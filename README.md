@@ -1,4 +1,5 @@
-## Exp 6 Simulation of Optical Communication System
+
+Exp 6 Simulation of Optical Communication System
 ## Introduction to OptiPerformer 
 ## Objective
 Download and install OptiPerformer software on your computer and run a sample file.
@@ -7,13 +8,13 @@ Download and install OptiPerformer software on your computer and run a sample fi
 
 ## Overview
 
-Optiwave introduces *OptiPerformer*, a free photonic design automation tool that harnesses the full power of OptiSystem and creates specific dynamic design scenarios for student use.
+Optiwave introduces **OptiPerformer**, a free photonic design automation tool that harnesses the full power of OptiSystem and creates specific dynamic design scenarios for student use.
 
 In this exercise, you will:
 - Download and install OptiPerformer on your PC/laptop.
 - Use your license to load and run OptiSystem simulations prepared for this course.
 
-The first simulation file (Introduction_OptiPerformer.osp) models a basic fiber optic system consisting of:
+The first simulation file (`Introduction_OptiPerformer.osp`) models a basic fiber optic system consisting of:
 - A transmitter
 - A fiber
 - A receiver
@@ -27,23 +28,23 @@ The system includes:
 ## Instructions
 
 1. Download and install OptiPerformer from [optiwave.com](https://optiwave.com).  
-2. Copy the Introduction_OptiPerformer.osp file to your PC.  
+2. Copy the `Introduction_OptiPerformer.osp` file to your PC.  
 3. Launch OptiPerformer.  
-4. Use the *File* menu or *Open File* button to open the fiber optic system file.  
+4. Use the **File** menu or **Open File** button to open the fiber optic system file.  
 5. Study the layout:
-   - *Transmitter* section includes:
+   - **Transmitter** section includes:
      - Binary source (PRBS generator)
      - Electrical pulse generator
      - Laser diode
      - External modulator  
-   - *Receiver* section includes:
+   - **Receiver** section includes:
      - Photodiode
      - Low-pass filter
      - Decision circuit with BER analyzer  
-6. Run the simulation using the *Start* button.  
+6. Run the simulation using the **Start** button.  
    - Progress will be displayed.
    - Message “Calculation Finished!” appears upon completion.  
-7. Double-click the *optical power meter* and *BER analyzer* windows.  
+7. Double-click the **optical power meter** and **BER analyzer** windows.  
    - Check “Show Eye Diagram” in the BER window.  
    - Optical power meter shows power in watts and dBm.  
    - BER window displays:
@@ -58,16 +59,35 @@ The system includes:
 
 ## Report
 
-<img width="1280" height="680" alt="image" src="https://github.com/user-attachments/assets/1cc60fcd-38ee-4195-ad09-46390f75c673" />
+1. Cover sheet (as per attached example).  
+2. Tabulation of received power, Q factor, and BER for 5 fiber lengths.  
+3. Plot of received power, Q factor, and BER vs. fiber length.  
+4. Description of eye diagram changes with increasing fiber length.
+
+---
 
 ## Tabulation
 
-*Transmission Analysis Across Fiber Lengths*
+**Transmission Analysis Across Fiber Lengths**
 
-![WhatsApp Image 2025-11-16 at 20 08 02](https://github.com/user-attachments/assets/e9eae64d-01a7-4099-a7eb-332ac0472f24)
+  <img width="1600" height="1168" alt="image" src="https://github.com/user-attachments/assets/3cba65c2-a762-476d-bad6-bc364f69d9ac" />
+
+## Graphs
+
+<img width="1912" height="1100" alt="image" src="https://github.com/user-attachments/assets/696589bb-5ec3-41ba-9b23-b8c4a34dfabf" />
+
+
+<img width="1909" height="975" alt="image" src="https://github.com/user-attachments/assets/b498c017-1034-4b9e-88f0-65abc6ffcfc0" />
+
+
+
+<img width="1919" height="980" alt="image" src="https://github.com/user-attachments/assets/41ae75ab-653b-481f-8fb1-385bb99b20e7" />
 
 
 ---
 
 ## RESULT
-Thus the simulation of optical communication system is successfully verified with BER analyzer.
+
+The optical communication system was successfully simulated using OptiPerformer. As the fiber length increased from 50 km to 150 km, the following trends were observed:
+
+Received optical power decreased due to fiber attenuation. Q-factor gradually decreased, indicating signal quality degradation. Bit Error Rate (BER) increased with distance, showing higher error probability. The eye diagram became more closed at longer fiber lengths, confirming dispersion and noise effects. Hence, the simulation verified that optical signal performance deteriorates with increasing fiber length due to attenuation and dispersion losses.
